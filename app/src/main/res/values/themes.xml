@@ -1,0 +1,9 @@
+<resources>
+    <style name="Theme.YTMCar" parent="Theme.MaterialComponents.DayNight.NoActionBar">
+        <item name="android:windowBackground">#15181C</item>
+        <item name="android:statusBarColor">#15181C</item>
+        <item name="android:navigationBarColor">#15181C</item>
+        <item name="colorPrimary">#19E3D4</item>
+        <item name="colorSecondary">#FFB02E</item>
+    </style>
+</resources>

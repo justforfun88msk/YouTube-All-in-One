@@ -1,0 +1,6 @@
+# AWG native process for Android, 2.28g
+The existing Android app expects an executable called libawg.so in nativeLibraryDir with -c, -http and -socks options. This module uses the pinned official amneziawg-go/v3 v3.1.20261221 implementation and the existing Android contract. It does not modify media access, account handling or authentication.
+ 
+Build with Go 1.25.5 and Android NDK r27d (Android API 26 minimum): set ANDROID_NDK_HOME, then run ./build.sh. The two executable PIE binaries will be placed into app/src/main/jniLibs. Third-party notices are in licenses and the app assets. For the host integration test build a Linux host binary with go build -buildvcs=false -o awg-host ., then run AWG_TEST_BINARY="$PWD/awg-host" go test -buildvcs=false -v ./... . The test creates a local AWG peer using generated fixture keys and verifies HTTP, CONNECT, SOCKS5 TCP and UDP, with no external media or live VPN server.
+ 
+The Android binary has not been run on a physical Android device in this revision. APKs are repackaged copies of the previous independently built 2.28g debug APK with unchanged DEX/resources/manifest, and newly signed. The subsequent AWG31-XRAY revision includes Xray for both ARM ABIs; see native/xray/README.md. Intended for testing, not production release.

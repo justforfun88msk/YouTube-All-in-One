@@ -1,0 +1,1 @@
+github.com/quic-go/qpack v0.6.0

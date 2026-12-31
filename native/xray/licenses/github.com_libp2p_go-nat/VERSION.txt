@@ -1,0 +1,1 @@
+github.com/libp2p/go-nat v1.0.1-0.20250821073202-01afc089f138
