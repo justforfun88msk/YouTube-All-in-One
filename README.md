@@ -59,3 +59,5 @@ Include Android version, CPU architecture, app version, steps, expected behavior
 ## Third-party code
 
 Third-party components retain their own licenses. See [packaged notices](app/src/main/assets/third_party), [AWG licenses](native/awg/licenses), [Xray licenses](native/xray/licenses) and [QuickJS license](native/quickjs/LICENSE). The bundled HEV AAR provides the Android tunnel bridge from [hev-socks5-tunnel](https://github.com/heiher/hev-socks5-tunnel). Gradle wrapper files retain their upstream notices.
+
+The original project code is available under the [MIT License](LICENSE). Third-party licenses remain in effect.
